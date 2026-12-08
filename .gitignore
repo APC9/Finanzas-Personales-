@@ -1,0 +1,19 @@
+node_modules
+dist
+*.local
+.DS_Store
+# Nunca subas extractos reales
+*.real.*
+extractos/
+test-results
+playwright-report
+# Descargas de versiones anteriores
+public/models/
+
+# Configuración privada y copias locales
+.env
+.env.*
+!.env.example
+.netlify/
+.wrangler/
+_actualizacion.tar
